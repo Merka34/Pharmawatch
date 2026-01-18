@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Pharmawatch</string>
+    
+    <!-- Main Screen -->
+    <string name="title_medicamentos">Mis Medicamentos</string>
+    <string name="btn_agregar">Agregar Medicamento</string>
+    <string name="sin_medicamentos">No hay medicamentos registrados</string>
+    
+    <!-- Add/Edit Screen -->
+    <string name="title_nuevo_medicamento">Nuevo Medicamento</string>
+    <string name="title_editar_medicamento">Editar Medicamento</string>
+    <string name="hint_nombre">Nombre del medicamento</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="hint_dosis">Dosis (ej: 500mg)</string>
+    <string name="hint_hora">Hora (HH:mm)</string>
+    <string name="hint_notas">Notas adicionales</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="btn_editar">Editar</string>
+    
+    <!-- Messages -->
+    <string name="medicamento_guardado">Medicamento guardado exitosamente</string>
+    <string name="medicamento_eliminado">Medicamento eliminado</string>
+    <string name="error_campos_vacios">Por favor completa todos los campos requeridos</string>
+    <string name="confirmar_eliminar">¿Estás seguro de que deseas eliminar este medicamento?</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+    
+    <!-- Widget -->
+    <string name="siguiente_medicamento">Próximo medicamento</string>
+    <string name="tiempo_restante">Tiempo restante</string>
+    <string name="minutos">minutos</string>
+    <string name="ahora">¡Ahora!</string>
+    <string name="sin_proxima_dosis">Sin próxima dosis</string>
+</resources>

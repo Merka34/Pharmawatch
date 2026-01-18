@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@color/background">
+
+        <EditText
+            android:id="@+id/et_nombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_nombre"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp" />
+
+        <EditText
+            android:id="@+id/et_descripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_descripcion"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp" />
+
+        <EditText
+            android:id="@+id/et_dosis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_dosis"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp" />
+
+        <EditText
+            android:id="@+id/et_hora"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_hora"
+            android:inputType="time"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp" />
+
+        <!-- Nuevos campos para repetición -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Configuración de Repetición"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_intervalo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cada cuántas horas (0 = solo una vez)"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp" />
+
+        <EditText
+            android:id="@+id/et_ultima_toma"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Última toma (HH:mm, hoy si está vacío)"
+            android:inputType="time"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <EditText
+                android:id="@+id/et_duracion"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Días (vacio=indefinido)"
+                android:inputType="number"
+                android:padding="12dp"
+                android:background="@color/white"
+                android:elevation="1dp"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btn_indefinido"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Indefinido"
+                android:backgroundTint="@color/blue_500" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/et_notas"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="@string/hint_notas"
+            android:inputType="textMultiLine"
+            android:padding="12dp"
+            android:background="@color/white"
+            android:layout_marginBottom="12dp"
+            android:gravity="top"
+            android:elevation="1dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="20dp">
+
+            <Button
+                android:id="@+id/btn_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_cancelar"
+                android:backgroundTint="@color/gray_500"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btn_save"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_guardar"
+                android:backgroundTint="@color/green_500" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_delete_form"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_eliminar"
+            android:backgroundTint="@color/red_500"
+            android:layout_marginTop="8dp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>
